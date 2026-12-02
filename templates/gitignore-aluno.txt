@@ -1,0 +1,12 @@
+# Skill do Professor Heitor (clonada separadamente — nunca versionar nos dados do aluno)
+.agents/skills/prof-heitor/
+
+# Arquivos temporários e de sistema
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
+
+# Opcional: descomente se não quiser subir arquivos .zip após extrair fotos
+# *.zip

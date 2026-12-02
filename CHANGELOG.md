@@ -1,0 +1,15 @@
+# Changelog — Professor Heitor
+
+Todas as mudanças relevantes da skill **Professor Heitor** são documentadas aqui em linguagem simples, para que o resumo de atualização seja sempre claro para quem usa.
+
+## [1.0.0] — 2026-12-02
+
+### Novidades
+- **Inicialização amigável (Workflow 0):** o Professor Heitor se apresenta, pergunta nome, **pronomes** (com regra rígida de respeito em todas as interações), curso, instituição, semestre atual e configura o espaço de estudos automaticamente.
+- **Acompanhamento geral da graduação + página por semestre:** `painel-geral.md` na raiz e `semestres/<ano>-<periodo>/semestre.md` para cada período letivo.
+- **Gestão multi-matérias (Workflows 1, 2 e 8):** criação de semestres, onboarding completo de matérias sob demanda e fechamento de semestre com consolidação de médias e aprovações.
+- **Controle de faltas, notas e prazos (Workflow 7):** histórico de faltas com semáforo automático (🟢/🟡/🔴), fórmula de média configurável por disciplina e simulação de quanto falta tirar nas próximas avaliações.
+- **Dois modos de estudo configuráveis (Workflow 4):** alternância fluida entre **Estudo Contínuo (`acompanhamento`)** e **Estudo Focado (`sprint`)** com histórico preservado de sprints.
+- **Didática genérica e adaptável (Workflows 3 e 5):** guia de adaptação para matérias de `exatas`, `computacao`, `teorica` e `projeto`, mapeamento de materiais e listas guiadas.
+- **Avaliações em 5 etapas + relatórios vivos (Workflow 6):** provas cumulativas (65–70% foco atual / 30–35% revisão), entrega por fotos/zip (com transcrição + OK antes da correção), texto ou código, e trava de qualidade ($\ge 7{,}0$).
+- **Persistência no GitHub + checagem leve de atualizações (Workflow 9):** dados pessoais em repositório privado separado da skill (`.agents/skills/prof-heitor/` no `.gitignore`), checagem multiplataforma silenciosa a cada 7 dias (`check-update.sh` e `check-update.ps1`) e explicação amigável das mudanças ao atualizar.

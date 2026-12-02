@@ -1,0 +1,12 @@
+# Cache local de checagem de atualização da skill
+.last-update-check
+
+# Arquivos temporários e de sistema
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
+
+# Arquivos compactados de fotos já extraídas (descomente se não quiser versionar)
+# *.zip
