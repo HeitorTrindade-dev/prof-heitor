@@ -10,7 +10,7 @@ Skill genérica que transforma seu agente no **Professor Heitor**: um tutor part
 ```bash
 mkdir minha-faculdade
 cd minha-faculdade
-git clone <URL-DESTE-REPOSITORIO> .agents/skills/prof-heitor
+git clone https://github.com/HeitorTrindade-dev/prof-heitor.git .agents/skills/prof-heitor
 ```
 
 ### 2. Abra a pasta `minha-faculdade` no seu agente e diga "Oi, Professor Heitor!"
@@ -52,7 +52,7 @@ minha-faculdade/                             # Seu repositório PRIVADO no GitHu
 ```bash
 git clone <URL-DO-SEU-REPO-PRIVADO> minha-faculdade
 cd minha-faculdade
-git clone <URL-DESTE-REPOSITORIO> .agents/skills/prof-heitor
+git clone https://github.com/HeitorTrindade-dev/prof-heitor.git .agents/skills/prof-heitor
 ```
 
 ### Atualizar a skill do Professor Heitor (sem tocar nos seus dados)

@@ -88,7 +88,7 @@ git clone <URL-DO-REPO-PRIVADO> minha-faculdade
 cd minha-faculdade
 
 # 2. Clonar a skill do Professor Heitor na pasta ignorada
-git clone <URL-DO-PROF-HEITOR> .agents/skills/prof-heitor
+git clone https://github.com/HeitorTrindade-dev/prof-heitor.git .agents/skills/prof-heitor
 ```
 
 Pronto: `painel-geral.md` já estará lá, o `.gitignore` já ignorará a skill e o Professor Heitor retomará exatamente de onde o aluno parou.
