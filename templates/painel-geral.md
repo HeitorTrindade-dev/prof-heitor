@@ -9,6 +9,7 @@
 - **Matérias concluídas:** `0` · **Em andamento:** `0`
 - **Média acumulada / CR:** `—`
 - **Backup GitHub (privado):** `<não configurado | URL ou nome do repo>`
+- **Sincronização GitHub:** `automatica` *(automatica | manual)*
 
 ---
 

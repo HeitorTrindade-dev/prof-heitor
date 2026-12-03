@@ -52,15 +52,17 @@ git push -u origin main
 
 ---
 
-## 2. Sincronização no Dia a Dia (Backup)
+## 2. Sincronização Dinâmica no Dia a Dia (Pull Inicial + Auto-Sync por Marcos)
 
-```bash
-git status
-git add -A
-git commit -m "<tipo>(<escopo>): <resumo claro>"
-git pull --rebase origin main
-git push
-```
+Os scripts em `scripts/` encapsulam todo o fluxo seguro (checam `.gitignore`, fazem commit, rodam **`git pull --rebase` obrigatório antes do `push`** e abortam o rebase automaticamente se houver conflito):
+
+### Pull automático no início da conversa
+- **Linux / macOS:** `bash .agents/skills/prof-heitor/scripts/sync-dados.sh --pull`
+- **Windows (PowerShell):** `powershell -ExecutionPolicy Bypass -File .agents/skills/prof-heitor/scripts/sync-dados.ps1 -PullOnly`
+
+### Sync automático em marcos (ou manual)
+- **Linux / macOS:** `bash .agents/skills/prof-heitor/scripts/sync-dados.sh "feat(calculo-2): nota P1 registrada"`
+- **Windows (PowerShell):** `powershell -ExecutionPolicy Bypass -File .agents/skills/prof-heitor/scripts/sync-dados.ps1 -Message "feat(calculo-2): nota P1 registrada"`
 
 ### Sugestões de mensagens de commit
 - `feat(calculo-2): avaliacao 02 corrigida e relatorio atualizado`
@@ -70,11 +72,12 @@ git push
 - `chore(sprint): ativa modo sprint para P1 de calculo-2`
 - `chore(sprint): encerra sprint da P1 e retorna ao estudo continuo`
 
-### Bons momentos para sugerir backup ao aluno
-- Após finalizar a inicialização (Workflow 0).
-- Após corrigir uma avaliação e gerar o relatório (Workflow 6).
-- Após lançar notas oficiais ou encerrar um sprint (Workflows 4 e 7).
-- Após encerrar um semestre (Workflow 8).
+### Marcos que disparam auto-sync (quando `Sincronização GitHub: automatica`)
+- Abrir ou encerrar semestre; criar matéria.
+- Registrar falta, nota ou prazo.
+- Ativar ou encerrar um Sprint.
+- Concluir correção de avaliação e gerar relatório.
+- Mapear materiais novos ou gerar lista guiada.
 
 ---
 

@@ -56,6 +56,7 @@ A skill fica clonada em `.agents/skills/prof-heitor/` e **ignorada no `.gitignor
 - [adaptacao-materias.md](./references/adaptacao-materias.md) — Adaptação da didática e correção por perfil (`exatas`, `computacao`, `teorica`, `projeto`).
 - [persistencia-github.md](./references/persistencia-github.md) — Guia técnico de setup, sincronização, resolução de conflitos e restauração no GitHub.
 - [scripts/check-update.sh](./scripts/check-update.sh) e [scripts/check-update.ps1](./scripts/check-update.ps1) — Checagem silenciosa de atualizações da skill (Linux/macOS e Windows, cooldown de 7 dias).
+- [scripts/sync-dados.sh](./scripts/sync-dados.sh) e [scripts/sync-dados.ps1](./scripts/sync-dados.ps1) — Sincronização dinâmica dos dados (pull inicial + auto-sync por marcos com `pull --rebase` obrigatório antes do `push`).
 - [templates/gitignore-aluno.txt](./templates/gitignore-aluno.txt) — Molde do `.gitignore` do repositório privado de dados.
 - [templates/painel-geral.md](./templates/painel-geral.md) — Molde do painel geral da graduação.
 - [templates/semestre.md](./templates/semestre.md) — Molde da página de cada semestre.
@@ -303,14 +304,33 @@ Disparado durante o **Workflow 0** ou quando houver pedido como *"configura o gi
 6. Faça o primeiro commit (`chore: inicializa acompanhamento academico com Prof. Heitor`) e envie com `git push -u origin main`.
 7. Registre o repositório configurado no campo correspondente de `painel-geral.md`.
 
-#### Parte B — Sincronização / Backup no Dia a Dia
-Disparado por *"salva no github"*, *"sincroniza"*, *"faz backup"*, *"push"* — ou sugerido pelo Professor Heitor após marcos relevantes (correção de avaliação, encerramento de sprint, atualização de notas/faltas ou fechamento de semestre).
+#### Parte B — Sincronização Dinâmica (Pull Automático + Auto-Sync por Marcos)
 
-1. Rode `git status` na raiz do workspace. Se não houver mudanças, avise que já está tudo salvo e sincronizado.
-2. Confirme que `.agents/skills/prof-heitor/` continua fora do rastreamento.
-3. Adicione as mudanças (`git add -A`) e faça commit com mensagem clara e semântica (ex.: `feat(calculo-2): correcao da avaliacao 02 e relatorio atualizado`, `chore(faltas): registra falta em redes`).
-4. Se o remoto tiver alterações mais novas, sincronize com `git pull --rebase origin main` antes de enviar.
-5. Envie com `git push` e confirme que os dados estão salvos com segurança no GitHub privado.
+Usa os scripts multiplataforma em `scripts/` para garantir que o `.gitignore` está intacto e que **sempre exista um `git pull --rebase` antes de qualquer `push`**.
+
+**1. Pull automático no início da sessão (multi-PC):**
+- Na primeira mensagem de uma conversa (quando `painel-geral.md` já existe e `Sincronização GitHub` for `automatica`), rode silenciosamente antes de ler/editar arquivos:
+  - Linux / macOS: `bash .agents/skills/prof-heitor/scripts/sync-dados.sh --pull`
+  - Windows (PowerShell): `powershell -ExecutionPolicy Bypass -File .agents/skills/prof-heitor/scripts/sync-dados.ps1 -PullOnly`
+- Se retornar `PULLED`, `OFFLINE`, `NO_REPO` ou `NO_REMOTE` → **silêncio total**, siga normalmente. Se retornar `CONFLICT` → avise que houve conflito com alterações de outro dispositivo (o rebase foi abortado com segurança) e ajude a resolver.
+
+**2. Auto-sync por marcos (e comando manual):**
+- Quando `Sincronização GitHub: automatica` estiver ativa, sincronize automaticamente ao concluir qualquer **marco real**:
+  - Abrir ou encerrar semestre; criar matéria.
+  - Registrar falta, nota ou prazo.
+  - Ativar ou encerrar um Sprint.
+  - Concluir correção de avaliação + relatório.
+  - Mapear materiais novos ou gerar lista guiada.
+- Também dispara manualmente por *"salva no github"*, *"sincroniza"*, *"faz backup"* ou *"push"*.
+- **Comando único (sempre faz commit → `pull --rebase` → `push`):**
+  - Linux / macOS: `bash .agents/skills/prof-heitor/scripts/sync-dados.sh "<tipo>(<escopo>): <resumo>"`
+  - Windows (PowerShell): `powershell -ExecutionPolicy Bypass -File .agents/skills/prof-heitor/scripts/sync-dados.ps1 -Message "<tipo>(<escopo>): <resumo>"`
+- **Como reagir à saída:**
+  - `SYNCED` → adicione 1 linha discreta no fim da resposta (`☁️ Sincronizado no GitHub.`).
+  - `OFFLINE_COMMITTED` → avise em 1 linha que foi salvo localmente e será enviado assim que a internet voltar.
+  - `CONFLICT` → avise que o `pull --rebase` detectou conflito e foi abortado com segurança; ajude a resolver antes de tentar novo push.
+  - `SKILL_NOT_IGNORED` → corrija `.gitignore` imediatamente para ignorar `.agents/skills/prof-heitor/` antes de commitar.
+  - `UP_TO_DATE`, `NO_REPO` ou `NO_REMOTE` → silêncio total (no modo manual, informe se não houver nada novo para enviar).
 
 #### Parte C — Verificar e Atualizar a Skill do Professor Heitor
 

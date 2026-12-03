@@ -2,6 +2,15 @@
 
 Todas as mudanças relevantes da skill **Professor Heitor** são documentadas aqui em linguagem simples, para que o resumo de atualização seja sempre claro para quem usa.
 
+## [1.1.0] — 2026-12-02
+
+### Novidades
+- **Sincronização dinâmica com o GitHub (Workflow 9):**
+  - **Pull automático no início da sessão:** puxa novidades do seu repositório privado antes de começar (ideal para quem usa notebook + PC de casa), com falha silenciosa se estiver offline.
+  - **Auto-sync por marcos:** commita e envia automaticamente ao concluir marcos reais (criar/fechar semestre, criar matéria, registrar faltas/notas/prazos, ativar/encerrar Sprint, corrigir avaliação ou gerar listas), avisando em 1 linha discreta (`☁️ Sincronizado no GitHub`).
+  - **Sempre faz `git pull --rebase` antes do `push`:** evita sobrescrever ou divergir histórico entre dispositivos, abortando o rebase com segurança caso detecte conflito.
+  - **Scripts multiplataforma:** adicionados `scripts/sync-dados.sh` (Linux/macOS) e `scripts/sync-dados.ps1` (Windows PowerShell), além do campo `Sincronização GitHub` (`automatica` | `manual`) no `painel-geral.md`.
+
 ## [1.0.2] — 2026-12-02
 
 ### Melhorias
