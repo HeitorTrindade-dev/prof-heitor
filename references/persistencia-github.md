@@ -117,5 +117,5 @@ git -C .agents/skills/prof-heitor log --stat <COMMIT_ANTERIOR>..HEAD
 ---
 
 ## 5. Cuidados com Arquivos Grandes
-- Fotos de avaliações e PDFs de listas normalmente são leves, mas evite versionar vídeos ou arquivos acima de **50 MB** (o GitHub bloqueia arquivos $> 100\text{ MB}$).
-- Se o aluno subir um `.zip` de fotos de WhatsApp em `avaliacoes/`, após extrair e concluir a correção, vale perguntar se pode remover o `.zip` redundante para manter o repositório enxuto.
+- As fotos de resolução e `.zip` em `avaliacoes/` são **apagados automaticamente após o OK na transcrição** (Workflow 6), mantendo o repositório sempre enxuto.
+- Evite versionar vídeos ou arquivos acima de **50 MB** em `materiais/` (o GitHub bloqueia arquivos $> 100\text{ MB}$).

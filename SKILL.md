@@ -229,7 +229,8 @@ Sempre que houver pedido de avaliação, simulado ou prova de desempenho em uma 
    - Se a entrega for diretamente em texto ou código legível, pode pular a confirmação de transcrição e ir direto para a etapa 4 (a menos que haja algo ambíguo).
 3. **Ajustar transcrição (se necessário):**
    - Se houver qualquer erro de leitura apontado em `respostas_estudante.md`, corrija antes de gerar a correção.
-4. **Gerar a correção (`correcao.md`):**
+4. **Limpar fotos e gerar a correção (`correcao.md`):**
+   - **Limpeza automática (somente após o OK):** assim que a transcrição em `respostas_estudante.md` receber o **OK**, apague as fotos da resolução (`.jpg`, `.jpeg`, `.png`, `.webp`, `.heic`) e eventuais `.zip` temporários dentro daquela pasta `avaliacoes/<numero>-<nome>/`, mantendo apenas os arquivos leves em markdown (`prova.md`, `respostas_estudante.md`, `correcao.md`) — evitando acumular lixo no repositório.
    - **Nota final (0 a 10)** e resumo de acertos por bloco/tópico.
    - **Correção questão por questão:** status (`Certo` / `Parcial` / `Errado` / `Em branco`), erro exato, o que melhorar e resolução correta e curta.
    - **Próximo foco de estudo** baseado nos erros encontrados.

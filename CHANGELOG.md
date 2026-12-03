@@ -2,6 +2,11 @@
 
 Todas as mudanças relevantes da skill **Professor Heitor** são documentadas aqui em linguagem simples, para que o resumo de atualização seja sempre claro para quem usa.
 
+## [1.0.1] — 2026-12-02
+
+### Melhorias
+- **Limpeza automática de fotos após a transcrição (Workflow 6):** assim que você der o **OK** em `respostas_estudante.md`, o Professor Heitor apaga automaticamente as fotos da resolução e eventuais `.zip` temporários dentro da pasta da avaliação, mantendo apenas os arquivos em markdown (`prova.md`, `respostas_estudante.md` e `correcao.md`) para evitar acumular arquivos pesados no repositório.
+
 ## [1.0.0] — 2026-12-02
 
 ### Novidades
