@@ -2,6 +2,11 @@
 
 Todas as mudanças relevantes da skill **Professor Heitor** são documentadas aqui em linguagem simples, para que o resumo de atualização seja sempre claro para quem usa.
 
+## [1.0.2] — 2026-12-02
+
+### Melhorias
+- **Escolha de plano ao criar matéria (Workflow 2):** ao criar uma disciplina nova, o Professor Heitor agora pergunta explicitamente se você prefere manter `plano-de-estudos.md` como **modelo em branco** ou já montar um **cronograma de estudos** personalizado na hora.
+
 ## [1.0.1] — 2026-12-02
 
 ### Melhorias

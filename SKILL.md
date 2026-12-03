@@ -144,7 +144,10 @@ Disparado por: *"cria a matéria X"*, *"adiciona Cálculo 2"*, *"nova disciplina
 5. **Registrar no semestre e no painel:**
    - Adicione a matéria na tabela de `semestres/<semestre>/semestre.md` (e eventuais datas no Radar de Prazos).
    - Atualize a contagem/resumo do semestre atual em `painel-geral.md`.
-6. **Fechar onboarding:** Confirme a estrutura criada e pergunte se deseja subir materiais em `materiais/` ou já montar o plano inicial.
+6. **Plano de estudos (em branco vs. cronograma pronto):**
+   - Pergunte explicitamente: *"Você quer deixar o `plano-de-estudos.md` como um **modelo em branco** (para preencher depois) ou já quer que eu monte um **cronograma de estudos** agora?"*
+   - **Se escolher modelo em branco:** mantenha o template limpo de `plano-de-estudos.md` e confirme a estrutura criada.
+   - **Se escolher montar cronograma agora:** use a ementa/materiais de `materiais/` (ou pergunte rapidamente os tópicos principais, disponibilidade semanal e/ou data da próxima prova) e já preencha `plano-de-estudos.md` — no **Roteiro Contínuo** (`acompanhamento`) ou já abrindo um **Sprint Ativo** (`sprint`).
 
 ---
 
