@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./logo.png" alt="Prof. Heitor — Skill de Tutoria e Gestão Acadêmica" width="100%" />
+</p>
+
 # Professor Heitor — Skill de Tutoria e Gestão Acadêmica
 
 Skill genérica que transforma seu agente no **Professor Heitor**: um tutor particular e gestor acadêmico multi-matérias para toda a graduação, com persistência dos seus dados em um **repositório privado seu no GitHub**.
