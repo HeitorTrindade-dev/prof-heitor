@@ -9,7 +9,7 @@ Este guia detalha o funcionamento da persistência de dados do aluno no **GitHub
 | Repositório | Onde fica no disco | Visibilidade | O que armazena |
 | :--- | :--- | :--- | :--- |
 | **Skill (`prof-heitor`)** | `<pasta-estudos>/.agents/skills/prof-heitor/` | Público / Template | `SKILL.md`, `references/`, `templates/` |
-| **Dados do Aluno** | `<pasta-estudos>/` (raiz) | **Privado** | `painel-geral.md`, `semestres/`, matérias, listas, fotos, notas, faltas e relatórios |
+| **Dados do Aluno** | `<pasta-estudos>/` (raiz) | **Privado** | `painel-geral.md`, `matriz-curricular.md`, `semestres/`, matérias, listas, fotos, notas, faltas e relatórios |
 
 ### Por que a skill fica no `.gitignore` do aluno?
 1. Evita conflito de repositório Git aninhado (submódulo acidental).
@@ -67,6 +67,8 @@ Os scripts em `scripts/` encapsulam todo o fluxo seguro (checam `.gitignore`, fa
 ### Sugestões de mensagens de commit
 - `feat(calculo-2): avaliacao 02 corrigida e relatorio atualizado`
 - `feat(semestre-2026-2): adiciona materia estrutura-de-dados`
+- `feat(matriz): cadastra matriz curricular e processa extrato 2026-2`
+- `feat(grade): define grade estrategica para 2027-1`
 - `chore(faltas): registra falta em redes`
 - `chore(notas): lanca nota da P1 em calculo-2`
 - `chore(sprint): ativa modo sprint para P1 de calculo-2`
@@ -74,6 +76,7 @@ Os scripts em `scripts/` encapsulam todo o fluxo seguro (checam `.gitignore`, fa
 
 ### Marcos que disparam auto-sync (quando `Sincronização GitHub: automatica`)
 - Abrir ou encerrar semestre; criar matéria.
+- Cadastrar/atualizar matriz curricular, processar histórico escolar ou fechar planejamento de grade.
 - Registrar falta, nota ou prazo.
 - Ativar ou encerrar um Sprint.
 - Concluir correção de avaliação e gerar relatório.

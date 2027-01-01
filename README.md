@@ -34,7 +34,8 @@ A arquitetura separa **a skill** dos **seus dados pessoais**:
 ```text
 minha-faculdade/                             # Seu repositório PRIVADO no GitHub
 ├── .gitignore                               # Ignora .agents/skills/prof-heitor/
-├── painel-geral.md                          # Visão geral do curso, médias, prazos e alertas
+├── painel-geral.md                          # Visão geral do curso, progresso curricular, médias, prazos e alertas
+├── matriz-curricular.md                     # Matriz do curso, pré-requisitos, histórico e integralização (opcional)
 ├── semestres/
 │   └── <ano>-<periodo>/                     # Ex.: 2026-2/
 │       ├── semestre.md                      # Página do semestre: matérias, notas, faltas e foco
@@ -77,6 +78,10 @@ git -C .agents/skills/prof-heitor pull
   - *"Cria o semestre 2026-2"*
   - *"Cria a matéria Cálculo 2"*
   - *"Fecha o semestre 2026-2"*
+- **Matriz Curricular, Histórico e Planejamento de Grade:**
+  - *"Aqui está a matriz curricular/PPC do meu curso, cadastra pra mim"*
+  - *"Atualiza meu progresso com este extrato escolar"*
+  - *"Me ajuda a planejar a grade do próximo semestre (caminho crítico, equilíbrio e cenários)"*
 - **Faltas, Notas e Prazos:**
   - *"Faltei hoje em Redes (2 aulas)"*
   - *"Tirei 7,5 na P1 de Cálculo 2"*

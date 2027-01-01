@@ -2,6 +2,15 @@
 
 Todas as mudanças relevantes da skill **Professor Heitor** são documentadas aqui em linguagem simples, para que o resumo de atualização seja sempre claro para quem usa.
 
+## [1.2.0] — 2027-01-01
+
+### Novidades
+- **Gestão de Matriz Curricular, Histórico Escolar e Planejamento Estratégico de Grade (Workflow 10):**
+  - **Matriz curricular persistida (`matriz-curricular.md`):** cadastro 100% genérico para qualquer curso e universidade a partir de PDF, imagem/print ou texto do PPC/fluxograma — estruturando obrigatórias por período (código, CH/créditos, oferta, pré/correquisitos e status), regras acadêmicas da instituição e requisitos extras (optativas específicas e complementares, extensão/horas complementares, estágio e TCC).
+  - **Atualização automática via extrato/histórico escolar:** recalcula aprovações, pendências, disciplinas recém-destravadas, evolução do CR/IRA, carga horária integralizada (`%`) e saldos restantes, atualizando também o novo bloco **Progresso Curricular** em `painel-geral.md`.
+  - **Planejamento estratégico de grade (`references/planejamento-grade.md`):** analisa caminho crítico (efeito dominó + oferta anual par/ímpar), identifica matérias "folha", equilibra o peso real com base no histórico recente usando coringas leves, propõe 2 a 3 cenários práticos (*Equilibrado*, *Ritmo Cheio* e *Recuperação/CR*), valida choques de horário (opcional), estima impacto no CR e dispara alertas silenciosos de gargalos de formatura.
+  - **Ponte direta com os workflows existentes:** após aprovar o combo de matérias, o Professor Heitor oferece criar o semestre (`Workflow 1`), gerar todas as fichas das matérias (`Workflow 2`) e sincronizar no GitHub (`Workflow 9`), além de integrar a atualização da matriz no fechamento de semestre (`Workflow 8`) e opcionalmente na inicialização (`Workflow 0`).
+
 ## [1.1.0] — 2026-12-02
 
 ### Novidades

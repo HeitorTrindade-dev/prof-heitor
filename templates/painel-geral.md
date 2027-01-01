@@ -13,6 +13,16 @@
 
 ---
 
+## Progresso Curricular
+
+- **Matriz curricular:** [matriz-curricular.md](./matriz-curricular.md) *(ainda não cadastrada — envie seu PPC/matriz quando quiser)*
+- **Integralização (CH / créditos):** `0 / —` (`0%`)
+- **Pendências abertas:** `0`
+- **Optativas (específicas / complementares):** `0 / —` · `0 / —`
+- **Extensão / horas complementares:** `0h / —`
+
+---
+
 ## Destaques do Semestre Atual
 
 ### Matérias em Sprint (Estudo Focado)
